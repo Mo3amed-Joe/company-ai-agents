@@ -1,0 +1,44 @@
+[submodule "vendor/Agent-Reach"]
+	path = vendor/Agent-Reach
+	url = https://github.com/Panniantong/Agent-Reach.git
+	shallow = true
+[submodule "vendor/ui-ux-pro-max-skill"]
+	path = vendor/ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+	shallow = true
+[submodule "vendor/impeccable"]
+	path = vendor/impeccable
+	url = https://github.com/pbakaus/impeccable.git
+	shallow = true
+[submodule "vendor/marketingskills"]
+	path = vendor/marketingskills
+	url = https://github.com/coreyhaines31/marketingskills.git
+	shallow = true
+[submodule "vendor/n8n"]
+	path = vendor/n8n
+	url = https://github.com/n8n-io/n8n.git
+	shallow = true
+[submodule "vendor/anthropics-skills"]
+	path = vendor/anthropics-skills
+	url = https://github.com/anthropics/skills.git
+	shallow = true
+[submodule "vendor/n8n-mcp"]
+	path = vendor/n8n-mcp
+	url = https://github.com/czlonkowski/n8n-mcp.git
+	shallow = true
+[submodule "vendor/openclaw"]
+	path = vendor/openclaw
+	url = https://github.com/openclaw/openclaw.git
+	shallow = true
+[submodule "vendor/mempalace"]
+	path = vendor/mempalace
+	url = https://github.com/MemPalace/mempalace.git
+	shallow = true
+[submodule "vendor/agency-agents"]
+	path = vendor/agency-agents
+	url = https://github.com/msitarzewski/agency-agents.git
+	shallow = true
+[submodule "vendor/three.js"]
+	path = vendor/three.js
+	url = https://github.com/mrdoob/three.js.git
+	shallow = true

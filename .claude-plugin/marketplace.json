@@ -1,0 +1,14 @@
+{
+  "name": "company-ai-agents",
+  "owner": {
+    "name": "Mo3amed-Joe"
+  },
+  "description": "A team of AI agent skills that runs a small business",
+  "plugins": [
+    {
+      "name": "company-ai-agents",
+      "source": "./",
+      "description": "A team of AI agent skills that runs a small business"
+    }
+  ]
+}
