@@ -3,10 +3,10 @@
   "version": "1.1.0",
   "description": "A team of AI agent skills that runs a small business",
   "author": {
-    "name": "Mr. Joe",
-    "url": "https://github.com/Mo3amed-Joe"
+    "name": "Mohamed Joe",
+    "url": "https://github.com/Mohamed-Joe"
   },
   "license": "Apache-2.0",
-  "repository": "https://github.com/Mo3amed-Joe/company-ai-agents",
-  "homepage": "https://github.com/Mo3amed-Joe/company-ai-agents"
+  "repository": "https://github.com/Mohamed-Joe/company-ai-agents",
+  "homepage": "https://github.com/Mohamed-Joe/company-ai-agents"
 }

@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[**Download ZIP**](https://github.com/Mo3amed-Joe/company-ai-agents/archive/refs/heads/main.zip) &nbsp;&middot;&nbsp; [**Install**](#install) &nbsp;&middot;&nbsp; [**Team**](#the-team) &nbsp;&middot;&nbsp; [**Rules**](rules/COMPANY.md)
+[**Download ZIP**](https://github.com/Mohamed-Joe/company-ai-agents/archive/refs/heads/main.zip) &nbsp;&middot;&nbsp; [**Install**](#install) &nbsp;&middot;&nbsp; [**Team**](#the-team) &nbsp;&middot;&nbsp; [**Rules**](rules/COMPANY.md)
 
 </div>
 
@@ -74,7 +74,7 @@
 <summary><picture><img src="docs/assets/platforms/tile-claude-code.svg" alt="Claude Code" title="Claude Code" width="20" height="20"></picture> <b>Claude Code</b></summary>
 
 ```
-/plugin marketplace add Mo3amed-Joe/company-ai-agents
+/plugin marketplace add Mohamed-Joe/company-ai-agents
 /plugin install company-ai-agents@company-ai-agents
 ```
 
@@ -85,7 +85,7 @@ Run both commands inside Claude Code.
 <summary><picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="20" height="20"></picture> <b>Codex</b></summary>
 
 ```
-git clone https://github.com/Mo3amed-Joe/company-ai-agents
+git clone https://github.com/Mohamed-Joe/company-ai-agents
 cd company-ai-agents
 ./install.sh codex
 ```
@@ -97,7 +97,7 @@ Skills go to ~/.agents/skills. Type $company to call the manager.
 <summary><picture><img src="docs/assets/platforms/tile-windows.svg" alt="Windows" title="Windows" width="20" height="20"></picture> <b>Windows</b></summary>
 
 ```
-git clone https://github.com/Mo3amed-Joe/company-ai-agents
+git clone https://github.com/Mohamed-Joe/company-ai-agents
 cd company-ai-agents
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
@@ -109,7 +109,7 @@ Add -Target claude, codex, cursor or gemini to install for one tool only.
 <summary><picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="20" height="20"></picture> <b>Cursor</b></summary>
 
 ```
-git clone https://github.com/Mo3amed-Joe/company-ai-agents
+git clone https://github.com/Mohamed-Joe/company-ai-agents
 cd company-ai-agents
 ./install.sh cursor
 ```
@@ -121,7 +121,7 @@ Skills go to ~/.cursor/skills.
 <summary><picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="20" height="20"></picture> <b>Gemini</b></summary>
 
 ```
-git clone https://github.com/Mo3amed-Joe/company-ai-agents
+git clone https://github.com/Mohamed-Joe/company-ai-agents
 cd company-ai-agents
 ./install.sh gemini
 ```
@@ -184,4 +184,8 @@ The original projects are linked as submodules, not copied. Download all of them
 
 ## License
 
-[Apache-2.0](LICENSE), Copyright 2026 Mr. Joe. Linked projects keep their own licenses.
+[Apache-2.0](LICENSE), Copyright 2026 Mohamed Joe. Linked projects keep their own licenses.
+
+<p align="center">
+  <picture><img src="assets/signature.svg" alt="Signature of Mohamed Joe" width="240"></picture>
+</p>

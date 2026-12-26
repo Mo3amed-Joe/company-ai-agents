@@ -6,14 +6,14 @@
 
 ## <img src="assets/platforms/claude-code.svg" alt="" width="18" height="18"> Claude Code (plugin, recommended)
 ```
-/plugin marketplace add Mo3amed-Joe/company-ai-agents
+/plugin marketplace add Mohamed-Joe/company-ai-agents
 /plugin install company-ai-agents@company-ai-agents
 ```
 Update with `/plugin marketplace update company-ai-agents`. Remove with `/plugin uninstall company-ai-agents@company-ai-agents`.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/platforms/apple-dark.svg"><img src="assets/platforms/apple.svg" alt="" width="18" height="18"></picture> <img src="assets/platforms/linux.svg" alt="" width="18" height="18"> macOS and Linux (script)
 ```
-git clone https://github.com/Mo3amed-Joe/company-ai-agents
+git clone https://github.com/Mohamed-Joe/company-ai-agents
 cd company-ai-agents
 ./install.sh claude      # or codex, cursor, gemini, all
 ```
@@ -21,7 +21,7 @@ One project only: `./install.sh claude --project /path/to/project`
 
 ## <img src="assets/platforms/windows.svg" alt="" width="18" height="18"> Windows (PowerShell)
 ```
-git clone https://github.com/Mo3amed-Joe/company-ai-agents
+git clone https://github.com/Mohamed-Joe/company-ai-agents
 cd company-ai-agents
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -Target claude
 ```
