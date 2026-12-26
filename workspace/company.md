@@ -1,5 +1,5 @@
-# ملف الشركة
-- الاسم: روقان (مثال، غيّره)
-- النشاط: قهوة
-- الجمهور:
-- اللغة: عربي
+# Company profile
+- Name: Rawaan (example, change it)
+- Business: coffee
+- Audience:
+- Language: English

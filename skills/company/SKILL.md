@@ -1,6 +1,6 @@
 ---
 name: company
-description: "Use to run a business task through the whole AI company: plan it, pick the roles, pass work between them, and get owner approval. Triggers: \"run the company\", \"\u0634\u063a\u0644 \u0627\u0644\u0634\u0631\u0643\u0629\", any multi-role request."
+description: "Use to run a business task through the whole AI company: plan it, pick the roles, pass work between them, and get owner approval. Triggers: \"run the company\" or any request that needs several roles."
 ---
 
 # company

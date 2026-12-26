@@ -1,8 +1,8 @@
-# المشاريع الخارجية
+# Third-party projects
 
-مربوطة كـ submodules في `vendor/`. كل مشروع ملك أصحابه ورخصته جواه وبتفضل معاه.
+Linked as git submodules in `vendor/`. Each belongs to its authors and keeps its own license.
 
-| المشروع | الرابط |
+| Project | Link |
 |---|---|
 | Agent-Reach | https://github.com/Panniantong/Agent-Reach |
 | ui-ux-pro-max-skill | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
@@ -16,5 +16,5 @@
 | agency-agents | https://github.com/msitarzewski/agency-agents |
 | three.js | https://github.com/mrdoob/three.js |
 
-مهارات `skills/` مكتوبة من الصفر للمستودع ده ومفيهاش نسخ من كود المشاريع دي.
-ملاحظة: n8n برخصة Sustainable Use License، ومهارات المستندات في anthropics/skills رخصتها مقيدة.
+The skills in `skills/` were written from scratch for this repository and copy no code from these projects.
+Note: n8n uses the Sustainable Use License, and the document skills in anthropics/skills have a restrictive license.

@@ -1,3 +1,3 @@
-# ذاكرة الشركة
+# Company memory
 
-<!-- سطر لكل قرار: التاريخ - القرار -->
+<!-- one line per decision: date - decision -->
