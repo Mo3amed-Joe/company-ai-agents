@@ -51,7 +51,7 @@ flowchart LR
 ## Install
 
 <details open>
-<summary><b>Claude Code</b></summary>
+<summary><img src="docs/assets/platforms/claude-code.svg" alt="" width="18" height="18"> <b>Claude Code</b></summary>
 
 ```
 /plugin marketplace add Mo3amed-Joe/company-ai-agents
@@ -62,7 +62,7 @@ Run both commands inside Claude Code.
 </details>
 
 <details>
-<summary><b>Codex</b></summary>
+<summary><img src="docs/assets/platforms/codex.svg" alt="" width="18" height="18"> <b>Codex</b></summary>
 
 ```
 git clone https://github.com/Mo3amed-Joe/company-ai-agents
@@ -74,7 +74,7 @@ Skills go to ~/.agents/skills. Type $company to call the manager.
 </details>
 
 <details>
-<summary><b>Windows</b></summary>
+<summary><img src="docs/assets/platforms/windows.svg" alt="" width="18" height="18"> <b>Windows</b></summary>
 
 ```
 git clone https://github.com/Mo3amed-Joe/company-ai-agents
@@ -86,7 +86,7 @@ Add -Target claude, codex, cursor or gemini to install for one tool only.
 </details>
 
 <details>
-<summary><b>Cursor / Gemini</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/cursor-dark.svg"><img src="docs/assets/platforms/cursor.svg" alt="" width="18" height="18"></picture> <img src="docs/assets/platforms/gemini.svg" alt="" width="18" height="18"> <b>Cursor / Gemini</b></summary>
 
 ```
 git clone https://github.com/Mo3amed-Joe/company-ai-agents
@@ -99,7 +99,7 @@ Skills go to ~/.cursor/skills and ~/.gemini/skills.
 </details>
 
 <details>
-<summary><b>Claude app</b></summary>
+<summary><img src="docs/assets/platforms/claude.svg" alt="" width="18" height="18"> <b>Claude app</b></summary>
 
 ```
 dist/company.zip
@@ -109,7 +109,7 @@ Turn on code execution in Settings > Capabilities, then Customize > Skills > Cre
 </details>
 
 <details>
-<summary><b>ChatGPT</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/chatgpt-dark.svg"><img src="docs/assets/platforms/chatgpt.svg" alt="" width="18" height="18"></picture> <b>ChatGPT</b></summary>
 
 ```
 dist/company.zip
