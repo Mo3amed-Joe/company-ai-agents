@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""Validate every skill and rebuild dist/*.zip. Usage: python tools/build.py"""
+import pathlib, re, sys, zipfile
+root = pathlib.Path(__file__).resolve().parent.parent
+(root / "dist").mkdir(exist_ok=True)
+errors, count = [], 0
+for skill in sorted((root / "skills").iterdir()):
+    f = skill / "SKILL.md"
+    if not f.is_file():
+        errors.append(f"{skill.name}: SKILL.md missing"); continue
+    text = f.read_text(encoding="utf-8").replace("\r\n", "\n")
+    m = re.match(r"---\nname: (\S+)\ndescription: (.+)\n---\n", text)
+    if not m:
+        errors.append(f"{skill.name}: bad frontmatter"); continue
+    if m[1] != skill.name or not re.fullmatch(r"[a-z0-9-]{1,64}", m[1]):
+        errors.append(f"{skill.name}: name must match the folder"); continue
+    if len(m[2]) > 1024:
+        errors.append(f"{skill.name}: description too long"); continue
+    info = zipfile.ZipInfo(f"{skill.name}/SKILL.md", (2026, 1, 1, 0, 0, 0))
+    info.compress_type, info.external_attr = zipfile.ZIP_DEFLATED, 0o644 << 16
+    with zipfile.ZipFile(root / "dist" / f"{skill.name}.zip", "w") as z:
+        z.writestr(info, text)
+    count += 1
+print("\n".join(errors) or f"OK: {count} skills validated and packaged")
+sys.exit(1 if errors else 0)

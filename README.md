@@ -132,6 +132,15 @@ Paste the file into the system prompt or the chat.
 
 The original projects are linked as submodules, not copied. Download all of them (large) with `./get-projects.sh`, or on Windows `git submodule update --init --depth 1`. GitHub's Download ZIP button leaves them out. See [THIRD_PARTY.md](THIRD_PARTY.md).
 
+## Documentation
+
+| Guide | Content |
+|---|---|
+| [Installation](docs/INSTALL.md) | Every system and app, update and removal |
+| [Tools](docs/TOOLS.md) | Optional projects and our scripts |
+| [Development](DEVELOPMENT.md) | Edit or add skills |
+| [Changelog](CHANGELOG.md) | Versions |
+
 ## FAQ
 
 **Does it cost anything?**<br>The skills add no fee. Your AI assistant uses its own plan or API credits.
@@ -141,3 +150,7 @@ The original projects are linked as submodules, not copied. Download all of them
 **Do I need the linked projects?**<br>No. Add one only when a role needs it, for example n8n for live automations. Each keeps its own license.
 
 **How do I remove it?**<br>Delete the company* folders from your skills directory, or run /plugin uninstall in Claude Code.
+
+## License
+
+[Apache-2.0](LICENSE), Copyright 2026 Mr. Joe. Linked projects keep their own licenses.

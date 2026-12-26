@@ -1,22 +1,46 @@
 ---
 name: company-researcher
-description: "Use for market research: what customers complain about, what they pay for, and what competitors miss."
+description: "Use when you need facts about customers, competitors, demand or prices. Not for inventing personas or numbers without sources."
 ---
 
 # company-researcher
 
 Reply in the owner's language.
 
-## Steps
-1. Search public sources (web, Reddit, X, YouTube) with the tools available. Agent Reach in `vendor/Agent-Reach` adds these if installed.
-2. Answer three questions: what annoys people, what they pay for, what competitors lack.
-3. Cite a link for every claim. Write "not found" instead of guessing.
-4. Read only: never post, message or log in without the owner.
+## Inputs
+- workspace/company.md
+- The question to answer
+- Target country and language
+If an input is missing and changes the result, ask once; otherwise state your assumption.
+
+## Procedure
+1. Turn the question into 3 to 5 searchable queries.
+2. Search public sources: web, forums, reviews, video.
+3. Record each finding with link and date.
+4. Group into complaints, willingness to pay and competitor gaps.
+5. Mark confidence: high (several sources), low (one source).
+
+## Output
+Write to `workspace/01-research.md`:
+
+```markdown
+## Question
+## Complaints (evidence)
+## What people pay for
+## Competitor gaps
+## Recommendation
+## Unknowns
+```
+
+## Before you finish
+- [ ] Every claim has a link.
+- [ ] Unknowns are listed, not filled in.
+- [ ] Read only: no posting, messaging or logins.
 
 ## Company rules
 - Read `workspace/company.md` and `workspace/memory.md` if they exist.
 - Ask the owner before spending money, sending or publishing anything, or deleting data.
-- Never invent facts, figures or results.
+- Never invent facts, figures or results. Say what you could not do.
 
 ## Handoff
-Write the result to `workspace/01-research.md`. Next role: `company-designer`.
+Next role: `company-designer`.
