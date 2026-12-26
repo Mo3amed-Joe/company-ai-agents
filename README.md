@@ -39,6 +39,10 @@
 
 <p align="center"><img src="docs/assets/how-it-works.svg" alt="How it works. You install the skills, describe your business in workspace/company.md and ask. General Manager, then Researcher, then Designer, then Art Director, then Marketing, then Operations, then Accountant, then Secretary work in turn, each writing a file in workspace/. Memory, HR and Office support every step. You approve anything that leaves your machine." width="480"></p>
 
+### The team in action
+
+<p align="center"><picture><img src="docs/assets/team-live.svg" alt="Animated simulation of an example run: the General Manager plans, then each role works in turn and writes its file, and you approve at the end." width="480"></picture></p>
+
 ## What happens, and what does not
 
 | It does | It does not |
