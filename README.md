@@ -8,6 +8,25 @@
 
 </div>
 
+## Works with
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/claude-code.svg" alt="Claude Code" width="48" height="48"><br><sub><b>Claude Code</b></sub></a></td>
+<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/claude.svg" alt="Claude app" width="48" height="48"><br><sub><b>Claude app</b></sub></a></td>
+<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/codex.svg" alt="Codex" width="48" height="48"><br><sub><b>Codex</b></sub></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/chatgpt-dark.svg"><img src="docs/assets/platforms/chatgpt.svg" alt="ChatGPT" width="48" height="48"></picture><br><sub><b>ChatGPT</b></sub></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/cursor-dark.svg"><img src="docs/assets/platforms/cursor.svg" alt="Cursor" width="48" height="48"></picture><br><sub><b>Cursor</b></sub></a></td>
+<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/gemini.svg" alt="Gemini" width="48" height="48"><br><sub><b>Gemini</b></sub></a></td>
+<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/windows.svg" alt="Windows" width="48" height="48"><br><sub><b>Windows</b></sub></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/apple-dark.svg"><img src="docs/assets/platforms/apple.svg" alt="macOS" width="48" height="48"></picture><br><sub><b>macOS</b></sub></a></td>
+</tr>
+</table>
+</div>
+
 ## How it works
 
 1. **Install.** Copy the skills into your assistant with one command or a ZIP upload.
