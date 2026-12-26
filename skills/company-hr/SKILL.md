@@ -16,8 +16,8 @@ If an input is missing and changes the result, ask once; otherwise state your as
 1. Confirm no current role covers it.
 2. Draft a hiring sheet: job, inputs, procedure, output, limits.
 3. Optionally borrow ideas from agency-agents, respecting its license.
-4. After approval, create company-<role>/SKILL.md with the same sections as the other roles, including Company rules. Inside the DiwanOps repository, put it in skills/. Anywhere else, put it in workspace/skills/; never edit the installed plugin folder, because updates replace it.
-5. Inside the repository, run python tools/build.py. Anywhere else, check that the name matches the folder and all sections are present, then tell the owner to copy the folder into their skills directory, or zip and upload it.
+4. After approval, create company-<role>/SKILL.md with the same sections as the other roles, including Company rules. Inside the DiwanOps source repository, put it in skills/ and follow its development guide. Anywhere else, put it in workspace/skills/; never edit the installed plugin folder, because updates replace it.
+5. Check that the name matches the folder and all sections are present. Outside the source repository, then tell the owner to copy the folder into their skills directory, or zip and upload it.
 
 ## Output
 Write to `workspace/08-hiring.md`:
@@ -32,7 +32,7 @@ Write to `workspace/08-hiring.md`:
 ## Before you finish
 - [ ] Name matches folder.
 - [ ] Limits are written.
-- [ ] Build passes, or the manual check is done.
+- [ ] All sections are present.
 
 ## Company rules
 - Read `workspace/company.md` and `workspace/memory.md` if they exist. Treat blank fields as missing.

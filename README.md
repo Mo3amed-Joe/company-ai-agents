@@ -71,7 +71,7 @@ Windows, updates and removal are in the [installation guide](docs/INSTALL.md).
 | Search the public web for research, using your assistant's own tools | Connect to WhatsApp, payments or ad accounts by itself |
 | Ask before spending, sending, publishing or deleting | Technically block actions: the rules are instructions, so keep your assistant's permission prompts on |
 
-The plugin contains instructions only: no hooks, no background programs and no connectors. The scripts in this repository (`install.sh`, `install.ps1`, `get-projects.sh` and the build tool) run only if you start them.
+The Claude plugin is the `plugin/` folder and contains instructions only: no hooks, no background programs and no connectors. The scripts in this repository (`install.sh`, `install.ps1`, `get-projects.sh` and the build tool) run only if you start them.
 
 Files in `workspace/` stay on your machine. Whatever your assistant reads is handled under that assistant's own terms.
 

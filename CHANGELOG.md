@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.1.0
+- The Claude plugin now lives in its own `plugin/` folder with only skills, a readme, a license and an icon. Scripts and linked projects are no longer installed with it.
+
 ## 2.0.0
 - New name: DiwanOps (was Company AI Agents). Skill names stay the same. Installed copies of the old plugin must be added again under the new name.
 - Manifests for Codex, Cursor and Gemini CLI, next to the Claude Code one.
