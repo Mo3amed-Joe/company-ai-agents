@@ -18,7 +18,7 @@
 4. Commit both the skill and `dist/`.
 
 ## Add a role
-Create `skills/company-<role>/SKILL.md` with the same sections: Inputs, Procedure, Output, Before you finish, Company rules. The folder name must equal `name`. Add it to the pipeline in `skills/company/SKILL.md`, the README table and `docs/index.html`.
+Create `skills/company-<role>/SKILL.md` with the same sections: Inputs, Procedure, Output, Before you finish, Company rules. Copy Company rules word for word: the build checks that they match in every skill. The folder name must equal `name`. Add it to the pipeline in `skills/company/SKILL.md`, the handoffs in `rules/COMPANY.md`, the README table and `docs/assets/how-it-works.svg`.
 
 ## Test
 ```

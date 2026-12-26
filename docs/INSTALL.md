@@ -67,5 +67,8 @@ Paste the content of a `SKILL.md` into the system prompt or the chat, with `rule
 - Update: `git pull`, then run the install script again.
 - Remove: `./install.sh all --uninstall`, or `.\install.ps1 -Uninstall`.
 
+## Where your work goes
+The team writes to `workspace/` inside the folder you have open, and creates it if needed. If that folder is a public git repository, add `workspace/` to its `.gitignore`: it can hold orders, invoices and customer names.
+
 ## Check it works
 Ask: "Run the company: write a launch plan for my business." A plan should appear in `workspace/00-plan.md`.

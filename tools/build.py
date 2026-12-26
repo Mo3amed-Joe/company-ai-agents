@@ -3,7 +3,9 @@
 import pathlib, re, sys, zipfile
 root = pathlib.Path(__file__).resolve().parent.parent
 (root / "dist").mkdir(exist_ok=True)
-errors, count = [], 0
+errors, count, rules = [], 0, None
+SECTIONS = ["Inputs", "Procedure", "Output", "Before you finish", "Company rules"]
+readme = (root / "README.md").read_text(encoding="utf-8")
 for skill in sorted((root / "skills").iterdir()):
     f = skill / "SKILL.md"
     if not f.is_file():
@@ -16,6 +18,16 @@ for skill in sorted((root / "skills").iterdir()):
         errors.append(f"{skill.name}: name must match the folder"); continue
     if len(m[2]) > 1024:
         errors.append(f"{skill.name}: description too long"); continue
+    found = re.findall(r"^## (.+)$", re.sub(r"```.*?```", "", text, flags=re.S), re.M)
+    missing = [s for s in SECTIONS if s not in found]
+    if missing:
+        errors.append(f"{skill.name}: missing sections: {', '.join(missing)}"); continue
+    block = re.search(r"^## Company rules\n(.*?)(?=^## |\Z)", text, re.M | re.S)[1].strip()
+    rules = rules or block
+    if block != rules:
+        errors.append(f"{skill.name}: Company rules differ from the other skills"); continue
+    if f"skills/{skill.name}/SKILL.md" not in readme:
+        errors.append(f"{skill.name}: not listed in README.md"); continue
     info = zipfile.ZipInfo(f"{skill.name}/SKILL.md", (2026, 1, 1, 0, 0, 0))
     info.compress_type, info.external_attr = zipfile.ZIP_DEFLATED, 0o644 << 16
     with zipfile.ZipFile(root / "dist" / f"{skill.name}.zip", "w") as z:

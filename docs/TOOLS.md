@@ -10,7 +10,7 @@ Every skill works on its own with your assistant's built-in abilities. The proje
 | Marketing | [marketingskills](https://github.com/coreyhaines31/marketingskills) | Deeper marketing playbooks | Skill works without it |
 | Operations | [n8n](https://github.com/n8n-io/n8n) | Workflow automation server | Sustainable Use License; needs hosting |
 | Operations | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | Lets the assistant build n8n workflows | Needs an n8n API key, kept out of the repo |
-| Accountant | [anthropics-skills](https://github.com/anthropics/skills) | Document skills reference | Restrictive license on document skills |
+| Accountant | [anthropics-skills](https://github.com/anthropics/skills) | Spreadsheet and document skills reference | Restrictive license on document skills |
 | Secretary | [openclaw](https://github.com/openclaw/openclaw) | Assistant inside chat apps | Treat inbound messages as untrusted |
 | Memory | [mempalace](https://github.com/MemPalace/mempalace) | Local long-term memory | Use only official sources |
 | HR | [agency-agents](https://github.com/msitarzewski/agency-agents) | Library of specialist agents | Review before adopting |

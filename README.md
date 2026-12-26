@@ -41,7 +41,7 @@
 
 ## <picture><img src="docs/assets/icons/section-workflow.svg" width="22" height="22" align="absmiddle" alt=""></picture> How it works
 
-<p align="center"><img src="docs/assets/how-it-works.svg" alt="How it works. You install the skills, describe your business in workspace/company.md and ask. General Manager, then Researcher, then Designer, then Art Director, then Marketing, then Operations, then Accountant, then Secretary work in turn, each writing a file in workspace/. Memory, HR and Office support every step. You approve anything that leaves your machine." width="480"></p>
+<p align="center"><img src="docs/assets/how-it-works.svg" alt="How it works. You install the skills, describe your business in workspace/company.md and ask. General Manager, then Researcher, then Marketing, then Designer, then Art Director, then Operations, then Accountant, then Secretary work in turn, each writing a file in workspace/. Memory, HR and Office support every step. You approve anything that leaves your machine." width="480"></p>
 
 ### The team in action
 
@@ -54,7 +54,7 @@
 | It does | It does not |
 |---|---|
 | Splits a business request into steps and runs each role in order | Run in the background: nothing happens until you ask |
-| Writes every result to a file in workspace/ so you can read and edit it | Install the linked projects: Agent Reach, n8n, OpenClaw and the rest are optional |
+| Writes every result to a file in workspace/ so you can read and edit it, and archives earlier versions | Install the linked projects: Agent Reach, n8n, OpenClaw and the rest are optional |
 | Follows the company rules before spending, sending or publishing | Connect to WhatsApp, payments or ad accounts by itself |
 | Works in any assistant that can read a SKILL.md file | Technically block actions: the rules are instructions to your assistant, so keep its permission prompts on |
 
@@ -66,14 +66,14 @@
 |---|---|---|---|---|
 | <img src="docs/assets/icons/company.svg" width="36" alt=""> | **General Manager**<br>[`company`](skills/company/SKILL.md) | Takes your request, splits it, and tracks every handoff | `workspace/00-plan.md` | - |
 | <img src="docs/assets/icons/company-researcher.svg" width="36" alt=""> | **Researcher**<br>[`company-researcher`](skills/company-researcher/SKILL.md) | Finds what the market actually wants, with sources | `workspace/01-research.md` | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) |
-| <img src="docs/assets/icons/company-designer.svg" width="36" alt=""> | **Designer**<br>[`company-designer`](skills/company-designer/SKILL.md) | Chooses colors, type and layout that fit the business | `workspace/02-design.md` | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| <img src="docs/assets/icons/company-art-director.svg" width="36" alt=""> | **Art Director**<br>[`company-art-director`](skills/company-art-director/SKILL.md) | Rejects weak work before a customer sees it | `workspace/03-review.md` | [impeccable](https://github.com/pbakaus/impeccable) |
-| <img src="docs/assets/icons/company-marketing.svg" width="36" alt=""> | **Marketing**<br>[`company-marketing`](skills/company-marketing/SKILL.md) | Writes the offer, the ad copy and the price proposal | `workspace/04-marketing.md` | [marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| <img src="docs/assets/icons/company-marketing.svg" width="36" alt=""> | **Marketing**<br>[`company-marketing`](skills/company-marketing/SKILL.md) | Writes the offer, the page and ad text, and the price proposal | `workspace/02-marketing.md` | [marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| <img src="docs/assets/icons/company-designer.svg" width="36" alt=""> | **Designer**<br>[`company-designer`](skills/company-designer/SKILL.md) | Designs the identity, pages, ads and slide decks | `workspace/03-design.md` | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| <img src="docs/assets/icons/company-art-director.svg" width="36" alt=""> | **Art Director**<br>[`company-art-director`](skills/company-art-director/SKILL.md) | Reviews finished work and sends weak work back, for up to two rounds | `workspace/04-review.md` | [impeccable](https://github.com/pbakaus/impeccable) |
 | <img src="docs/assets/icons/company-operations.svg" width="36" alt=""> | **Operations**<br>[`company-operations`](skills/company-operations/SKILL.md) | Designs the order flow and its automations | `workspace/05-operations.md` | [n8n](https://github.com/n8n-io/n8n) |
-| <img src="docs/assets/icons/company-accountant.svg" width="36" alt=""> | **Accountant**<br>[`company-accountant`](skills/company-accountant/SKILL.md) | Produces invoices, spreadsheets, contracts and decks | `workspace/06-accounts.md` | [skills](https://github.com/anthropics/skills) |
+| <img src="docs/assets/icons/company-accountant.svg" width="36" alt=""> | **Accountant**<br>[`company-accountant`](skills/company-accountant/SKILL.md) | Produces invoices, budgets, spreadsheets and contract drafts | `workspace/06-accounts.md` | [skills](https://github.com/anthropics/skills) |
 | <img src="docs/assets/icons/company-secretary.svg" width="36" alt=""> | **Secretary**<br>[`company-secretary`](skills/company-secretary/SKILL.md) | Drafts replies and logs incoming orders | `workspace/07-secretary.md` | [openclaw](https://github.com/openclaw/openclaw) |
 | <img src="docs/assets/icons/company-memory.svg" width="36" alt=""> | **Memory**<br>[`company-memory`](skills/company-memory/SKILL.md) | Keeps decisions so nobody on the team forgets | `workspace/memory.md` | [mempalace](https://github.com/MemPalace/mempalace) |
-| <img src="docs/assets/icons/company-hr.svg" width="36" alt=""> | **HR**<br>[`company-hr`](skills/company-hr/SKILL.md) | Spots a missing role and drafts a new one | `workspace/09-hiring.md` | [agency-agents](https://github.com/msitarzewski/agency-agents) |
+| <img src="docs/assets/icons/company-hr.svg" width="36" alt=""> | **HR**<br>[`company-hr`](skills/company-hr/SKILL.md) | Spots a missing role and drafts a new one | `workspace/08-hiring.md` | [agency-agents](https://github.com/msitarzewski/agency-agents) |
 | <img src="docs/assets/icons/company-office.svg" width="36" alt=""> | **Office**<br>[`company-office`](skills/company-office/SKILL.md) | Builds a status board of who produced what | `workspace/office.html` | [three.js](https://github.com/mrdoob/three.js) |
 
 <a name="install"></a>

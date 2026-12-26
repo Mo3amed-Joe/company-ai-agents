@@ -1,5 +1,10 @@
 # Company profile
-- Name: Rawaan (example, change it)
-- Business: coffee
+
+<!-- Fill in what you know. Blank fields count as missing, and the team will ask. Example: Name: Rawaan, Offer: roasted coffee beans -->
+
+- Name:
+- Offer:
 - Audience:
-- Language: English
+- Country:
+- Language:
+- Budget limit:
