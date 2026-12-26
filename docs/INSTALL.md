@@ -26,6 +26,22 @@ cd company-ai-agents
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -Target claude
 ```
 
+## <picture><img src="assets/platforms/tile-cursor.svg" alt="" width="18" height="18"></picture> Cursor
+
+```
+./install.sh cursor
+```
+
+Skills go to `~/.cursor/skills`.
+
+## <picture><img src="assets/platforms/tile-gemini.svg" alt="" width="18" height="18"></picture> Gemini
+
+```
+./install.sh gemini
+```
+
+Skills go to `~/.gemini/skills`.
+
 ## Where files go
 | Target | Folder |
 |---|---|

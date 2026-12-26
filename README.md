@@ -1,8 +1,16 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="Company AI Agents: a small business team packaged as AI agent skills" width="100%">
+<picture><img src="docs/assets/banner.svg" alt="Company AI Agents: a small business team packaged as AI agent skills" width="520"></picture>
 
-![skills](https://img.shields.io/badge/skills-11-f0b35a?style=flat-square) ![assistants](https://img.shields.io/badge/Claude%20%7C%20Codex%20%7C%20ChatGPT%20%7C%20Cursor%20%7C%20Gemini-14181f?style=flat-square)
+![skills](https://img.shields.io/badge/skills-11-f0b35a?style=flat-square)
+
+<picture><img src="docs/assets/platforms/tile-claude-code.svg" alt="Claude Code" title="Claude Code" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-claude.svg" alt="Claude app" title="Claude app" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="32" height="32"></picture>
+
+</div>
+
+**Company AI Agents** is a team of 11 skills that works like a small business. You describe your business and ask for what you need. Each role does its part, saves it to a file, and hands it to the next one. You review the results and approve anything that goes out.
+
+<div align="center">
 
 [**Install**](#install) &nbsp;&middot;&nbsp; [**Team**](#the-team) &nbsp;&middot;&nbsp; [**Rules**](rules/COMPANY.md)
 
@@ -13,16 +21,16 @@
 <div align="center">
 <table>
 <tr>
-<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/claude-code.svg" alt="Claude Code" width="48" height="48"><br><sub><b>Claude Code</b></sub></a></td>
-<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/claude.svg" alt="Claude app" width="48" height="48"><br><sub><b>Claude app</b></sub></a></td>
-<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/codex.svg" alt="Codex" width="48" height="48"><br><sub><b>Codex</b></sub></a></td>
-<td align="center" width="25%"><a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/chatgpt-dark.svg"><img src="docs/assets/platforms/chatgpt.svg" alt="ChatGPT" width="48" height="48"></picture><br><sub><b>ChatGPT</b></sub></a></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-claude-code.svg" alt="Claude Code" title="Claude Code" width="40" height="40"></picture><br><sub><b>Claude Code</b></sub></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-claude.svg" alt="Claude app" title="Claude app" width="40" height="40"></picture><br><sub><b>Claude app</b></sub></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="40" height="40"></picture><br><sub><b>Codex</b></sub></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="40" height="40"></picture><br><sub><b>ChatGPT</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/cursor-dark.svg"><img src="docs/assets/platforms/cursor.svg" alt="Cursor" width="48" height="48"></picture><br><sub><b>Cursor</b></sub></a></td>
-<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/gemini.svg" alt="Gemini" width="48" height="48"><br><sub><b>Gemini</b></sub></a></td>
-<td align="center" width="25%"><a href="#install"><img src="docs/assets/platforms/windows.svg" alt="Windows" width="48" height="48"><br><sub><b>Windows</b></sub></a></td>
-<td align="center" width="25%"><a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/apple-dark.svg"><img src="docs/assets/platforms/apple.svg" alt="macOS" width="48" height="48"></picture><br><sub><b>macOS</b></sub></a></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="40" height="40"></picture><br><sub><b>Cursor</b></sub></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="40" height="40"></picture><br><sub><b>Gemini</b></sub></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-windows.svg" alt="Windows" title="Windows" width="40" height="40"></picture><br><sub><b>Windows</b></sub></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-apple.svg" alt="macOS" title="macOS" width="40" height="40"></picture><br><sub><b>macOS</b></sub></td>
 </tr>
 </table>
 </div>
@@ -59,7 +67,7 @@
 ## Install
 
 <details open>
-<summary><img src="docs/assets/platforms/claude-code.svg" alt="" width="18" height="18"> <b>Claude Code</b></summary>
+<summary><picture><img src="docs/assets/platforms/tile-claude-code.svg" alt="Claude Code" title="Claude Code" width="20" height="20"></picture> <b>Claude Code</b></summary>
 
 ```
 /plugin marketplace add Mo3amed-Joe/company-ai-agents
@@ -70,7 +78,7 @@ Run both commands inside Claude Code.
 </details>
 
 <details>
-<summary><img src="docs/assets/platforms/codex.svg" alt="" width="18" height="18"> <b>Codex</b></summary>
+<summary><picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="20" height="20"></picture> <b>Codex</b></summary>
 
 ```
 git clone https://github.com/Mo3amed-Joe/company-ai-agents
@@ -82,7 +90,7 @@ Skills go to ~/.agents/skills. Type $company to call the manager.
 </details>
 
 <details>
-<summary><img src="docs/assets/platforms/windows.svg" alt="" width="18" height="18"> <b>Windows</b></summary>
+<summary><picture><img src="docs/assets/platforms/tile-windows.svg" alt="Windows" title="Windows" width="20" height="20"></picture> <b>Windows</b></summary>
 
 ```
 git clone https://github.com/Mo3amed-Joe/company-ai-agents
@@ -94,20 +102,31 @@ Add -Target claude, codex, cursor or gemini to install for one tool only.
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/cursor-dark.svg"><img src="docs/assets/platforms/cursor.svg" alt="" width="18" height="18"></picture> <img src="docs/assets/platforms/gemini.svg" alt="" width="18" height="18"> <b>Cursor / Gemini</b></summary>
+<summary><picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="20" height="20"></picture> <b>Cursor</b></summary>
 
 ```
 git clone https://github.com/Mo3amed-Joe/company-ai-agents
 cd company-ai-agents
 ./install.sh cursor
-./install.sh gemini
 ```
 
-Skills go to ~/.cursor/skills and ~/.gemini/skills.
+Skills go to ~/.cursor/skills.
 </details>
 
 <details>
-<summary><img src="docs/assets/platforms/claude.svg" alt="" width="18" height="18"> <b>Claude app</b></summary>
+<summary><picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="20" height="20"></picture> <b>Gemini</b></summary>
+
+```
+git clone https://github.com/Mo3amed-Joe/company-ai-agents
+cd company-ai-agents
+./install.sh gemini
+```
+
+Skills go to ~/.gemini/skills.
+</details>
+
+<details>
+<summary><picture><img src="docs/assets/platforms/tile-claude.svg" alt="Claude app" title="Claude app" width="20" height="20"></picture> <b>Claude app</b></summary>
 
 ```
 dist/company.zip
@@ -117,7 +136,7 @@ Turn on code execution in Settings > Capabilities, then Customize > Skills > Cre
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/platforms/chatgpt-dark.svg"><img src="docs/assets/platforms/chatgpt.svg" alt="" width="18" height="18"></picture> <b>ChatGPT</b></summary>
+<summary><picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="20" height="20"></picture> <b>ChatGPT</b></summary>
 
 ```
 dist/company.zip
