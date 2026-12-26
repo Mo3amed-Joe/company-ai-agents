@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[**Install**](#install) &nbsp;&middot;&nbsp; [**Team**](#the-team) &nbsp;&middot;&nbsp; [**Rules**](rules/COMPANY.md)
+[**Download ZIP**](https://github.com/Mo3amed-Joe/company-ai-agents/archive/refs/heads/main.zip) &nbsp;&middot;&nbsp; [**Install**](#install) &nbsp;&middot;&nbsp; [**Team**](#the-team) &nbsp;&middot;&nbsp; [**Rules**](rules/COMPANY.md)
 
 </div>
 
