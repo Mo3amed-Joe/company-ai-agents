@@ -184,8 +184,8 @@ The original projects are linked as submodules, not copied. Download all of them
 
 ## License
 
-[Apache-2.0](LICENSE), Copyright 2026 Mohamed Joe. Linked projects keep their own licenses.
+[Apache-2.0](LICENSE), Copyright 2026 Mr. Joe. Linked projects keep their own licenses.
 
 <p align="center">
-  <picture><img src="assets/signature.svg" alt="Signature of Mohamed Joe" width="240"></picture>
+  <picture><img src="assets/signature.svg" alt="Signature of Mr. Joe" width="240"></picture>
 </p>
