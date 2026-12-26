@@ -17,7 +17,7 @@ If an input is missing and changes the result, ask once; otherwise state your as
 2. Draft a hiring sheet: job, inputs, procedure, output, limits.
 3. Optionally borrow ideas from agency-agents, respecting its license.
 4. After approval, create company-<role>/SKILL.md with the same sections as the other roles, including Company rules. Inside the DiwanOps source repository, put it in skills/ and follow its development guide. Anywhere else, put it in workspace/skills/; never edit the installed plugin folder, because updates replace it.
-5. Check that the name matches the folder and all sections are present. Outside the source repository, then tell the owner to copy the folder into their skills directory, or zip and upload it.
+5. Check that the name matches the folder and all sections are present. Outside the source repository, also tell the owner to copy the folder into their skills directory, or zip and upload it.
 
 ## Output
 Write to `workspace/08-hiring.md`:
