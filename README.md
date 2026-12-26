@@ -4,7 +4,7 @@
 
 ![skills](https://img.shields.io/badge/skills-11-f0b35a?style=flat-square)
 
-<picture><img src="docs/assets/platforms/tile-anthropic.svg" alt="Anthropic" title="Anthropic" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="32" height="32"></picture>
+<picture><img src="docs/assets/platforms/tile-anthropic.svg" alt="Anthropic" title="Anthropic" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-claude.svg" alt="Claude" title="Claude" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="32" height="32"></picture>
 
 </div>
 
@@ -24,11 +24,12 @@
 <table>
 <tr>
 <td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-anthropic.svg" alt="Anthropic" title="Anthropic" width="40" height="40"></picture><br><sub><b>Anthropic</b></sub></td>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-claude.svg" alt="Claude" title="Claude" width="40" height="40"></picture><br><sub><b>Claude</b></sub></td>
 <td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="40" height="40"></picture><br><sub><b>Codex</b></sub></td>
 <td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="40" height="40"></picture><br><sub><b>ChatGPT</b></sub></td>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="40" height="40"></picture><br><sub><b>Cursor</b></sub></td>
 </tr>
 <tr>
+<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="40" height="40"></picture><br><sub><b>Cursor</b></sub></td>
 <td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="40" height="40"></picture><br><sub><b>Gemini</b></sub></td>
 <td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-windows.svg" alt="Windows" title="Windows" width="40" height="40"></picture><br><sub><b>Windows</b></sub></td>
 <td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-apple.svg" alt="macOS" title="macOS" width="40" height="40"></picture><br><sub><b>macOS</b></sub></td>
