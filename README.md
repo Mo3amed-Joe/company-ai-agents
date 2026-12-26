@@ -18,7 +18,7 @@
 
 <a name="works-with"></a>
 
-## <img src="docs/assets/icons/section-blocks.svg" width="22" height="22" align="absmiddle" alt=""> Works with
+## <picture><img src="docs/assets/icons/section-blocks.svg" width="22" height="22" align="absmiddle" alt=""></picture> Works with
 
 <div align="center">
 <table>
@@ -39,7 +39,7 @@
 
 <a name="how-it-works"></a>
 
-## <img src="docs/assets/icons/section-workflow.svg" width="22" height="22" align="absmiddle" alt=""> How it works
+## <picture><img src="docs/assets/icons/section-workflow.svg" width="22" height="22" align="absmiddle" alt=""></picture> How it works
 
 <p align="center"><img src="docs/assets/how-it-works.svg" alt="How it works. You install the skills, describe your business in workspace/company.md and ask. General Manager, then Researcher, then Designer, then Art Director, then Marketing, then Operations, then Accountant, then Secretary work in turn, each writing a file in workspace/. Memory, HR and Office support every step. You approve anything that leaves your machine." width="480"></p>
 
@@ -49,7 +49,7 @@
 
 <a name="what-happens-and-what-does-not"></a>
 
-## <img src="docs/assets/icons/section-shield-check.svg" width="22" height="22" align="absmiddle" alt=""> What happens, and what does not
+## <picture><img src="docs/assets/icons/section-shield-check.svg" width="22" height="22" align="absmiddle" alt=""></picture> What happens, and what does not
 
 | It does | It does not |
 |---|---|
@@ -60,7 +60,7 @@
 
 <a name="the-team"></a>
 
-## <img src="docs/assets/icons/section-users.svg" width="22" height="22" align="absmiddle" alt=""> The team
+## <picture><img src="docs/assets/icons/section-users.svg" width="22" height="22" align="absmiddle" alt=""></picture> The team
 
 | | Role | Job | Writes | Optional project |
 |---|---|---|---|---|
@@ -78,7 +78,7 @@
 
 <a name="install"></a>
 
-## <img src="docs/assets/icons/section-download.svg" width="22" height="22" align="absmiddle" alt=""> Install
+## <picture><img src="docs/assets/icons/section-download.svg" width="22" height="22" align="absmiddle" alt=""></picture> Install
 
 <details open>
 <summary><picture><img src="docs/assets/platforms/tile-claude-code.svg" alt="Claude Code" title="Claude Code" width="20" height="20"></picture> <b>Claude Code</b></summary>
@@ -171,13 +171,13 @@ Paste the file into the system prompt or the chat.
 
 <a name="linked-projects"></a>
 
-## <img src="docs/assets/icons/section-link.svg" width="22" height="22" align="absmiddle" alt=""> Linked projects
+## <picture><img src="docs/assets/icons/section-link.svg" width="22" height="22" align="absmiddle" alt=""></picture> Linked projects
 
 The original projects are linked as submodules, not copied. Download all of them (large) with `./get-projects.sh`, or on Windows `git submodule update --init --depth 1`. GitHub's Download ZIP button leaves them out. See [THIRD_PARTY.md](THIRD_PARTY.md).
 
 <a name="documentation"></a>
 
-## <img src="docs/assets/icons/section-book-open.svg" width="22" height="22" align="absmiddle" alt=""> Documentation
+## <picture><img src="docs/assets/icons/section-book-open.svg" width="22" height="22" align="absmiddle" alt=""></picture> Documentation
 
 | Guide | Content |
 |---|---|
@@ -188,7 +188,7 @@ The original projects are linked as submodules, not copied. Download all of them
 
 <a name="faq"></a>
 
-## <img src="docs/assets/icons/section-circle-question-mark.svg" width="22" height="22" align="absmiddle" alt=""> FAQ
+## <picture><img src="docs/assets/icons/section-circle-question-mark.svg" width="22" height="22" align="absmiddle" alt=""></picture> FAQ
 
 **Does it cost anything?**<br>The skills add no fee. Your AI assistant uses its own plan or API credits.
 
@@ -200,7 +200,7 @@ The original projects are linked as submodules, not copied. Download all of them
 
 <a name="license"></a>
 
-## <img src="docs/assets/icons/section-scale.svg" width="22" height="22" align="absmiddle" alt=""> License
+## <picture><img src="docs/assets/icons/section-scale.svg" width="22" height="22" align="absmiddle" alt=""></picture> License
 
 [Apache-2.0](LICENSE), Copyright 2026 Mr. Joe. Linked projects keep their own licenses.
 
