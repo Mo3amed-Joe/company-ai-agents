@@ -16,7 +16,9 @@
 
 </div>
 
-## Works with
+<a name="works-with"></a>
+
+## <img src="docs/assets/icons/section-blocks.svg" width="22" height="22" align="absmiddle" alt=""> Works with
 
 <div align="center">
 <table>
@@ -35,7 +37,9 @@
 </table>
 </div>
 
-## How it works
+<a name="how-it-works"></a>
+
+## <img src="docs/assets/icons/section-workflow.svg" width="22" height="22" align="absmiddle" alt=""> How it works
 
 <p align="center"><img src="docs/assets/how-it-works.svg" alt="How it works. You install the skills, describe your business in workspace/company.md and ask. General Manager, then Researcher, then Designer, then Art Director, then Marketing, then Operations, then Accountant, then Secretary work in turn, each writing a file in workspace/. Memory, HR and Office support every step. You approve anything that leaves your machine." width="480"></p>
 
@@ -43,7 +47,9 @@
 
 <p align="center"><picture><img src="docs/assets/team-live.svg" alt="Animated simulation of an example run: the General Manager plans, then each role works in turn and writes its file, and you approve at the end." width="480"></picture></p>
 
-## What happens, and what does not
+<a name="what-happens-and-what-does-not"></a>
+
+## <img src="docs/assets/icons/section-shield-check.svg" width="22" height="22" align="absmiddle" alt=""> What happens, and what does not
 
 | It does | It does not |
 |---|---|
@@ -52,7 +58,9 @@
 | Follows the company rules before spending, sending or publishing | Connect to WhatsApp, payments or ad accounts by itself |
 | Works in any assistant that can read a SKILL.md file | Technically block actions: the rules are instructions to your assistant, so keep its permission prompts on |
 
-## The team
+<a name="the-team"></a>
+
+## <img src="docs/assets/icons/section-users.svg" width="22" height="22" align="absmiddle" alt=""> The team
 
 | | Role | Job | Writes | Optional project |
 |---|---|---|---|---|
@@ -68,7 +76,9 @@
 | <img src="docs/assets/icons/company-hr.svg" width="36" alt=""> | **HR**<br>[`company-hr`](skills/company-hr/SKILL.md) | Spots a missing role and drafts a new one | `workspace/09-hiring.md` | [agency-agents](https://github.com/msitarzewski/agency-agents) |
 | <img src="docs/assets/icons/company-office.svg" width="36" alt=""> | **Office**<br>[`company-office`](skills/company-office/SKILL.md) | Builds a status board of who produced what | `workspace/office.html` | [three.js](https://github.com/mrdoob/three.js) |
 
-## Install
+<a name="install"></a>
+
+## <img src="docs/assets/icons/section-download.svg" width="22" height="22" align="absmiddle" alt=""> Install
 
 <details open>
 <summary><picture><img src="docs/assets/platforms/tile-claude-code.svg" alt="Claude Code" title="Claude Code" width="20" height="20"></picture> <b>Claude Code</b></summary>
@@ -159,11 +169,15 @@ skills/company/SKILL.md
 Paste the file into the system prompt or the chat.
 </details>
 
-## Linked projects
+<a name="linked-projects"></a>
+
+## <img src="docs/assets/icons/section-link.svg" width="22" height="22" align="absmiddle" alt=""> Linked projects
 
 The original projects are linked as submodules, not copied. Download all of them (large) with `./get-projects.sh`, or on Windows `git submodule update --init --depth 1`. GitHub's Download ZIP button leaves them out. See [THIRD_PARTY.md](THIRD_PARTY.md).
 
-## Documentation
+<a name="documentation"></a>
+
+## <img src="docs/assets/icons/section-book-open.svg" width="22" height="22" align="absmiddle" alt=""> Documentation
 
 | Guide | Content |
 |---|---|
@@ -172,7 +186,9 @@ The original projects are linked as submodules, not copied. Download all of them
 | [Development](DEVELOPMENT.md) | Edit or add skills |
 | [Changelog](CHANGELOG.md) | Versions |
 
-## FAQ
+<a name="faq"></a>
+
+## <img src="docs/assets/icons/section-circle-question-mark.svg" width="22" height="22" align="absmiddle" alt=""> FAQ
 
 **Does it cost anything?**<br>The skills add no fee. Your AI assistant uses its own plan or API credits.
 
@@ -182,10 +198,15 @@ The original projects are linked as submodules, not copied. Download all of them
 
 **How do I remove it?**<br>Delete the company* folders from your skills directory, or run /plugin uninstall in Claude Code.
 
-## License
+<a name="license"></a>
+
+## <img src="docs/assets/icons/section-scale.svg" width="22" height="22" align="absmiddle" alt=""> License
 
 [Apache-2.0](LICENSE), Copyright 2026 Mr. Joe. Linked projects keep their own licenses.
 
 <p align="center">
-  <picture><img src="assets/signature.svg" alt="Signature of Mr. Joe" width="240"></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg">
+    <img src="docs/assets/signature-light.svg" alt="Signature of Mr. Joe, copyright 2026" width="260">
+  </picture>
 </p>
