@@ -8,7 +8,7 @@
 | `rules/` | Company rules |
 | `workspace/` | Your business files; only the two templates are tracked |
 | `vendor/` | Third-party submodules, do not edit |
-| `docs/` | Website and guides |
+| `docs/` | Guides and images |
 | `.claude-plugin/` | Claude Code plugin and marketplace manifests |
 
 ## Change a skill

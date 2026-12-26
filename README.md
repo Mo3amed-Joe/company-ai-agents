@@ -4,7 +4,7 @@
 
 ![skills](https://img.shields.io/badge/skills-11-f0b35a?style=flat-square) ![assistants](https://img.shields.io/badge/Claude%20%7C%20Codex%20%7C%20ChatGPT%20%7C%20Cursor%20%7C%20Gemini-14181f?style=flat-square)
 
-[**Website**](https://mo3amed-joe.github.io/company-ai-agents/) &nbsp;&middot;&nbsp; [**Install**](#install) &nbsp;&middot;&nbsp; [**Team**](#the-team) &nbsp;&middot;&nbsp; [**Rules**](rules/COMPANY.md)
+[**Install**](#install) &nbsp;&middot;&nbsp; [**Team**](#the-team) &nbsp;&middot;&nbsp; [**Rules**](rules/COMPANY.md)
 
 </div>
 
@@ -29,18 +29,7 @@
 
 ## How it works
 
-1. **Install.** Copy the skills into your assistant with one command or a ZIP upload.
-2. **Describe your business.** Edit workspace/company.md with your name, audience and language.
-3. **Ask.** Say: "Run the company: plan a launch for my coffee brand."
-4. **Approve.** Read the files, correct what you want, and approve anything that leaves your machine.
-
-```mermaid
-flowchart LR
-  You((You)) --> GM[General Manager] --> R[Researcher] --> D[Designer] --> A[Art Director] --> M[Marketing] --> O[Operations] --> F[Accountant] --> S[Secretary] --> You
-  Mem[(Memory)] -.- GM
-  HR[HR] -.- GM
-  Office[Office] -.- GM
-```
+<p align="center"><img src="docs/assets/how-it-works.svg" alt="How it works. You install the skills, describe your business in workspace/company.md and ask. General Manager, then Researcher, then Designer, then Art Director, then Marketing, then Operations, then Accountant, then Secretary work in turn, each writing a file in workspace/. Memory, HR and Office support every step. You approve anything that leaves your machine." width="480"></p>
 
 ## What happens, and what does not
 

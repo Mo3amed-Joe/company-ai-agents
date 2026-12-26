@@ -8,3 +8,5 @@
 
 ## 1.0.0
 - First release: 11 skills, installers, website.
+
+- Removed the external website. The How it works section is now one diagram in the README.
