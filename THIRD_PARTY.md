@@ -21,4 +21,4 @@ Note: n8n uses the Sustainable Use License, and the document skills in anthropic
 
 ## Platform icons
 
-The files in `docs/assets/platforms/` come from [@lobehub/icons-static-svg](https://github.com/lobehub/lobe-icons) 1.107.0 (MIT) and [devicon](https://github.com/devicons/devicon) 2.18.0 (MIT); the `-dark` files are white copies for dark backgrounds. The names and logos are trademarks of their owners and are used only to show which platform each instruction is for. They do not imply endorsement, and the Apache-2.0 license of this repository does not cover them.
+The platform icons used in the README come from [@lobehub/icons-static-svg](https://github.com/lobehub/lobe-icons) 1.107.0 (MIT). The names and logos are trademarks of their owners and are used only to show which platform each instruction is for. They do not imply endorsement, and the Apache-2.0 license of this repository does not cover them.

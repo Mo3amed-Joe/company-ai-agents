@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0
+- New name: DiwanOps (was Company AI Agents). Skill names stay the same. Installed copies of the old plugin must be added again under the new name.
+- Manifests for Codex, Cursor and Gemini CLI, next to the Claude Code one.
+- ZIP files moved out of the plugin to the `downloads` branch.
+- Shorter README and installation guide.
+
 ## 1.2.0
 - Marketing now writes the text before the Designer builds the page. Files renumbered: `02-marketing.md`, `03-design.md`, `04-review.md`, `08-hiring.md`.
 - "Changes needed" goes back to the role that owns the fix, for at most two rounds.

@@ -1,48 +1,44 @@
 # Installation
 
-## Requirements
-- `git` for the script methods. Python 3 only if you develop the skills.
-- An assistant that reads `SKILL.md` files, or any chat AI you can paste text into.
-
-## <img src="assets/platforms/claude-code.svg" alt="" width="18" height="18"> Claude Code (plugin, recommended)
+## Claude Code
 ```
-/plugin marketplace add Mohamed-Joe/company-ai-agents
-/plugin install company-ai-agents@company-ai-agents
+/plugin marketplace add Mohamed-Joe/diwanops
+/plugin install diwanops@diwanops
 ```
-Update with `/plugin marketplace update company-ai-agents`. Remove with `/plugin uninstall company-ai-agents@company-ai-agents`.
+Update with `/plugin marketplace update diwanops`. Remove with `/plugin uninstall diwanops@diwanops`.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/platforms/apple-dark.svg"><img src="assets/platforms/apple.svg" alt="" width="18" height="18"></picture> <img src="assets/platforms/linux.svg" alt="" width="18" height="18"> macOS and Linux (script)
+If you had the earlier version, Company AI Agents, remove it first with `/plugin uninstall company-ai-agents@company-ai-agents`.
+
+## Claude app
+Open Plugins, choose Add, then Add marketplace, and enter `Mohamed-Joe/diwanops`. To add single skills instead, upload the [ZIP files](https://github.com/Mohamed-Joe/diwanops/tree/downloads), starting with `company.zip`.
+
+## Codex
 ```
-git clone https://github.com/Mohamed-Joe/company-ai-agents
-cd company-ai-agents
-./install.sh claude      # or codex, cursor, gemini, all
+codex plugin marketplace add Mohamed-Joe/diwanops
 ```
-One project only: `./install.sh claude --project /path/to/project`
+Then install DiwanOps from the plugin list. You can also use the script below with `codex`.
 
-## <img src="assets/platforms/windows.svg" alt="" width="18" height="18"> Windows (PowerShell)
+## Gemini CLI
 ```
-git clone https://github.com/Mohamed-Joe/company-ai-agents
-cd company-ai-agents
-powershell -ExecutionPolicy Bypass -File .\install.ps1 -Target claude
+gemini extensions install https://github.com/Mohamed-Joe/diwanops
 ```
+Update with `gemini extensions update diwanops`.
 
-## <picture><img src="assets/platforms/tile-cursor.svg" alt="" width="18" height="18"></picture> Cursor
-
+## Script for Claude Code, Codex, Cursor and Gemini
+macOS and Linux:
 ```
-./install.sh cursor
+git clone https://github.com/Mohamed-Joe/diwanops diwanops
+cd diwanops
+./install.sh cursor      # or claude, codex, gemini, all
 ```
-
-Skills go to `~/.cursor/skills`.
-
-## <picture><img src="assets/platforms/tile-gemini.svg" alt="" width="18" height="18"></picture> Gemini
-
+Windows (PowerShell):
 ```
-./install.sh gemini
+git clone https://github.com/Mohamed-Joe/diwanops diwanops
+cd diwanops
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -Target cursor
 ```
+For one project only, add `--project /path/to/project` (Windows: `-Project C:\path`).
 
-Skills go to `~/.gemini/skills`.
-
-## Where files go
 | Target | Folder |
 |---|---|
 | claude | `~/.claude/skills` |
@@ -50,22 +46,13 @@ Skills go to `~/.gemini/skills`.
 | cursor | `~/.cursor/skills` |
 | gemini | `~/.gemini/skills` |
 
-Restart the assistant if the skills do not appear.
+Update: `git pull`, then run the script again. Remove: `./install.sh all --uninstall`, or `.\install.ps1 -Uninstall`. Restart the assistant if the skills do not appear.
 
-## <img src="assets/platforms/claude.svg" alt="" width="18" height="18"> Claude app (desktop and web)
-1. Enable code execution in Settings > Capabilities.
-2. Open Customize > Skills > Create skill.
-3. Upload the ZIP files from `dist/`, one per skill. Start with `company.zip`, then add the roles.
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/platforms/chatgpt-dark.svg"><img src="assets/platforms/chatgpt.svg" alt="" width="18" height="18"></picture> ChatGPT
-Skills > Create > Upload from your computer, then pick a ZIP from `dist/`. Availability depends on your plan and workspace.
+## ChatGPT
+Skills, then Create, then Upload from your computer, and pick one of the [ZIP files](https://github.com/Mohamed-Joe/diwanops/tree/downloads). Availability depends on your plan and workspace.
 
 ## Any other AI
 Paste the content of a `SKILL.md` into the system prompt or the chat, with `rules/COMPANY.md`.
-
-## Update and remove
-- Update: `git pull`, then run the install script again.
-- Remove: `./install.sh all --uninstall`, or `.\install.ps1 -Uninstall`.
 
 ## Where your work goes
 The team writes to `workspace/` inside the folder you have open, and creates it if needed. If that folder is a public git repository, add `workspace/` to its `.gitignore`: it can hold orders, invoices and customer names.

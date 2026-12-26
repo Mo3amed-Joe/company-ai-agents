@@ -1,14 +1,14 @@
 {
-  "name": "company-ai-agents",
+  "name": "diwanops",
   "owner": {
-    "name": "Mohamed-Joe"
+    "name": "Mr. Joe"
   },
-  "description": "A team of AI agent skills that runs a small business",
+  "description": "An AI operations team for your organization: 11 roles that research, write, design, automate, invoice and follow up, with your approval before anything goes out",
   "plugins": [
     {
-      "name": "company-ai-agents",
+      "name": "diwanops",
       "source": "./",
-      "description": "A team of AI agent skills that runs a small business"
+      "description": "An AI operations team for your organization: 11 roles that research, write, design, automate, invoice and follow up, with your approval before anything goes out"
     }
   ]
 }

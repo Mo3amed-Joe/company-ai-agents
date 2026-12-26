@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Validate every skill and rebuild dist/*.zip. Usage: python tools/build.py"""
-import pathlib, re, sys, zipfile
+import json, pathlib, re, sys, zipfile
 root = pathlib.Path(__file__).resolve().parent.parent
 (root / "dist").mkdir(exist_ok=True)
 errors, count, rules = [], 0, None
 SECTIONS = ["Inputs", "Procedure", "Output", "Before you finish", "Company rules"]
 readme = (root / "README.md").read_text(encoding="utf-8")
+manifests = [".claude-plugin/plugin.json", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json", "gemini-extension.json"]
+ids = {(m["name"], m["version"]) for m in (json.loads((root / p).read_text(encoding="utf-8")) for p in manifests)}
+if len(ids) != 1:
+    errors.append(f"manifests disagree on name or version: {sorted(ids)}")
 for skill in sorted((root / "skills").iterdir()):
     f = skill / "SKILL.md"
     if not f.is_file():

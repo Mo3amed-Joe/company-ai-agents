@@ -1,12 +1,23 @@
 {
-  "name": "company-ai-agents",
-  "version": "1.2.0",
-  "description": "A team of AI agent skills that runs a small business",
+  "name": "diwanops",
+  "displayName": "DiwanOps",
+  "version": "2.0.0",
+  "description": "An AI operations team for your organization: 11 roles that research, write, design, automate, invoice and follow up, with your approval before anything goes out",
   "author": {
     "name": "Mr. Joe",
     "url": "https://github.com/Mohamed-Joe"
   },
   "license": "Apache-2.0",
-  "repository": "https://github.com/Mohamed-Joe/company-ai-agents",
-  "homepage": "https://github.com/Mohamed-Joe/company-ai-agents"
+  "repository": "https://github.com/Mohamed-Joe/diwanops",
+  "homepage": "https://github.com/Mohamed-Joe/diwanops",
+  "keywords": [
+    "operations",
+    "business",
+    "team",
+    "skills",
+    "marketing",
+    "design",
+    "invoicing",
+    "automation"
+  ]
 }

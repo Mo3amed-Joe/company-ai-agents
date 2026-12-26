@@ -1,0 +1,42 @@
+{
+  "name": "diwanops",
+  "version": "2.0.0",
+  "description": "An AI operations team for your organization: 11 roles that research, write, design, automate, invoice and follow up, with your approval before anything goes out",
+  "author": {
+    "name": "Mr. Joe",
+    "url": "https://github.com/Mohamed-Joe"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/Mohamed-Joe/diwanops",
+  "homepage": "https://github.com/Mohamed-Joe/diwanops",
+  "keywords": [
+    "operations",
+    "business",
+    "team",
+    "skills",
+    "marketing",
+    "design",
+    "invoicing",
+    "automation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DiwanOps",
+    "shortDescription": "An AI operations team for your organization",
+    "longDescription": "An AI operations team for your organization: 11 roles that research, write, design, automate, invoice and follow up, with your approval before anything goes out.",
+    "developerName": "Mr. Joe",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Mohamed-Joe/diwanops",
+    "defaultPrompt": [
+      "Run the company: plan a launch for my business.",
+      "Prepare an invoice for my last order."
+    ],
+    "brandColor": "#F0B35A",
+    "logo": "./docs/assets/logo.png",
+    "composerIcon": "./docs/assets/logo.png"
+  }
+}

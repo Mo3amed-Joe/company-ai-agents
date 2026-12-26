@@ -2,3 +2,4 @@ workspace/*
 !workspace/company.md
 !workspace/memory.md
 .DS_Store
+dist/

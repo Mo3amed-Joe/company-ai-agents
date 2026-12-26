@@ -16,7 +16,7 @@ If an input is missing and changes the result, ask once; otherwise state your as
 1. Confirm no current role covers it.
 2. Draft a hiring sheet: job, inputs, procedure, output, limits.
 3. Optionally borrow ideas from agency-agents, respecting its license.
-4. After approval, create company-<role>/SKILL.md with the same sections as the other roles, including Company rules. Inside the company-ai-agents repository, put it in skills/. Anywhere else, put it in workspace/skills/; never edit the installed plugin folder, because updates replace it.
+4. After approval, create company-<role>/SKILL.md with the same sections as the other roles, including Company rules. Inside the DiwanOps repository, put it in skills/. Anywhere else, put it in workspace/skills/; never edit the installed plugin folder, because updates replace it.
 5. Inside the repository, run python tools/build.py. Anywhere else, check that the name matches the folder and all sections are present, then tell the owner to copy the folder into their skills directory, or zip and upload it.
 
 ## Output

@@ -1,3 +1,5 @@
-# Company AI Agents
+# DiwanOps
 
-This repository is a team of skills in `skills/`. Start with `skills/company/SKILL.md`. Follow `rules/COMPANY.md`. Work files live in `workspace/`. After editing a skill, run `python tools/build.py`. `vendor/` is third-party code: reference only.
+A team of 11 role skills in `skills/` that runs the operations of a business. For a request that needs several roles, start with `skills/company/SKILL.md`; for a single task, use that role directly. Follow `rules/COMPANY.md`. Write results to `workspace/` in the folder the user has open.
+
+When editing this repository: run `python tools/build.py` after changing a skill. `vendor/` is third-party code, for reference only.

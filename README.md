@@ -1,212 +1,91 @@
-<div align="center">
+# DiwanOps
 
-<picture><img src="docs/assets/banner.svg" alt="Company AI Agents: a small business team packaged as AI agent skills" width="520"></picture>
+![DiwanOps: the AI operations team for your organization](docs/assets/banner.svg)
 
-![skills](https://img.shields.io/badge/skills-11-f0b35a?style=flat-square)
+**The AI operations team for your organization.** *Diwan* is the office that runs an institution; *Ops* is how it gets run.
 
-<picture><img src="docs/assets/platforms/tile-anthropic.svg" alt="Anthropic" title="Anthropic" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-claude.svg" alt="Claude" title="Claude" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="32" height="32"></picture> <picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="32" height="32"></picture>
+DiwanOps gives your AI assistant 11 roles that work like a real team. Say what you need. Each role does its part, saves it to a file and hands it to the next. Nothing is sent, spent or published until you approve it.
 
-</div>
+![Claude](docs/assets/platforms/tile-claude.svg) ![Claude Code](docs/assets/platforms/tile-claude-code.svg) ![Codex](docs/assets/platforms/tile-codex.svg) ![ChatGPT](docs/assets/platforms/tile-chatgpt.svg) ![Cursor](docs/assets/platforms/tile-cursor.svg) ![Gemini](docs/assets/platforms/tile-gemini.svg)
 
-**Company AI Agents** is a team of 11 skills that works like a small business. You describe your business and ask for what you need. Each role does its part, saves it to a file, and hands it to the next one. You review the results and approve anything that goes out.
+[Install](#install) · [The team](#the-team) · [What it does and does not do](#what-it-does-and-does-not-do) · [Rules](rules/COMPANY.md) · [Changelog](CHANGELOG.md)
 
-<div align="center">
+## Try it
 
-[**Download ZIP**](https://github.com/Mohamed-Joe/company-ai-agents/archive/refs/heads/main.zip) &nbsp;&middot;&nbsp; [**Install**](#install) &nbsp;&middot;&nbsp; [**Team**](#the-team) &nbsp;&middot;&nbsp; [**Rules**](rules/COMPANY.md)
+After installing, ask your assistant:
 
-</div>
+- "Run the company: plan a launch for my coffee brand."
+- "Prepare an invoice for the last order."
+- "Read these customer messages, log the orders and draft the replies."
 
-<a name="works-with"></a>
+It works in any language: the team answers in yours.
 
-## <picture><img src="docs/assets/icons/section-blocks.svg" width="22" height="22" align="absmiddle" alt=""></picture> Works with
+## How it works
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-anthropic.svg" alt="Anthropic" title="Anthropic" width="40" height="40"></picture><br><sub><b>Anthropic</b></sub></td>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-claude.svg" alt="Claude" title="Claude" width="40" height="40"></picture><br><sub><b>Claude</b></sub></td>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="40" height="40"></picture><br><sub><b>Codex</b></sub></td>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="40" height="40"></picture><br><sub><b>ChatGPT</b></sub></td>
-</tr>
-<tr>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="40" height="40"></picture><br><sub><b>Cursor</b></sub></td>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="40" height="40"></picture><br><sub><b>Gemini</b></sub></td>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-windows.svg" alt="Windows" title="Windows" width="40" height="40"></picture><br><sub><b>Windows</b></sub></td>
-<td align="center" width="25%"><picture><img src="docs/assets/platforms/tile-apple.svg" alt="macOS" title="macOS" width="40" height="40"></picture><br><sub><b>macOS</b></sub></td>
-</tr>
-</table>
-</div>
-
-<a name="how-it-works"></a>
-
-## <picture><img src="docs/assets/icons/section-workflow.svg" width="22" height="22" align="absmiddle" alt=""></picture> How it works
-
-<p align="center"><img src="docs/assets/how-it-works.svg" alt="How it works. You install the skills, describe your business in workspace/company.md and ask. General Manager, then Researcher, then Marketing, then Designer, then Art Director, then Operations, then Accountant, then Secretary work in turn, each writing a file in workspace/. Memory, HR and Office support every step. You approve anything that leaves your machine." width="480"></p>
+![How it works. General Manager, Researcher, Marketing, Designer, Art Director, Operations, Accountant and Secretary work in turn, each writing a file in workspace. Memory, HR and Office support every step. You approve anything that leaves your machine.](docs/assets/how-it-works.svg)
 
 ### The team in action
 
-<p align="center"><picture><img src="docs/assets/team-live.svg" alt="Animated simulation of an example run: the General Manager plans, then each role works in turn and writes its file, and you approve at the end." width="480"></picture></p>
+![Animated example run: each role works in turn and writes its file, and you approve at the end.](docs/assets/team-live.svg)
 
-<a name="what-happens-and-what-does-not"></a>
+The General Manager runs only the roles a request needs. For a single task you can call one role directly.
 
-## <picture><img src="docs/assets/icons/section-shield-check.svg" width="22" height="22" align="absmiddle" alt=""></picture> What happens, and what does not
+## The team
+
+| | Role | Skill | Job | Writes in `workspace/` |
+|---|---|---|---|---|
+| ![General Manager](docs/assets/icons/company.svg) | **General Manager** | [`company`](skills/company/SKILL.md) | Takes the request, plans it and runs only the roles it needs | `00-plan.md` |
+| ![Researcher](docs/assets/icons/company-researcher.svg) | **Researcher** | [`company-researcher`](skills/company-researcher/SKILL.md) | Finds what the market wants, with a link for every claim | `01-research.md` |
+| ![Marketing](docs/assets/icons/company-marketing.svg) | **Marketing** | [`company-marketing`](skills/company-marketing/SKILL.md) | Writes the offer, the page and ad text, and the price proposal | `02-marketing.md` |
+| ![Designer](docs/assets/icons/company-designer.svg) | **Designer** | [`company-designer`](skills/company-designer/SKILL.md) | Designs the identity, pages, ads and slide decks | `03-design.md` |
+| ![Art Director](docs/assets/icons/company-art-director.svg) | **Art Director** | [`company-art-director`](skills/company-art-director/SKILL.md) | Reviews finished work and sends weak work back, for up to two rounds | `04-review.md` |
+| ![Operations](docs/assets/icons/company-operations.svg) | **Operations** | [`company-operations`](skills/company-operations/SKILL.md) | Designs the order flow and its automations | `05-operations.md` |
+| ![Accountant](docs/assets/icons/company-accountant.svg) | **Accountant** | [`company-accountant`](skills/company-accountant/SKILL.md) | Prepares invoices, budgets, spreadsheets and contract drafts | `06-accounts.md` |
+| ![Secretary](docs/assets/icons/company-secretary.svg) | **Secretary** | [`company-secretary`](skills/company-secretary/SKILL.md) | Drafts replies and logs incoming orders | `07-secretary.md` |
+| ![Memory](docs/assets/icons/company-memory.svg) | **Memory** | [`company-memory`](skills/company-memory/SKILL.md) | Keeps decisions so nobody forgets them | `memory.md` |
+| ![HR](docs/assets/icons/company-hr.svg) | **HR** | [`company-hr`](skills/company-hr/SKILL.md) | Drafts a new role when one is missing | `08-hiring.md` |
+| ![Office](docs/assets/icons/company-office.svg) | **Office** | [`company-office`](skills/company-office/SKILL.md) | Builds a status board of who produced what | `office.html` |
+
+Orders are kept in `orders.md` and invoice numbers in `invoices.md`. Earlier results move to `archive/` instead of being overwritten.
+
+## Install
+
+| Assistant | How |
+|---|---|
+| **Claude Code** | `/plugin marketplace add Mohamed-Joe/diwanops`, then `/plugin install diwanops@diwanops` |
+| **Claude app** | Plugins, then Add, then Add marketplace, and enter `Mohamed-Joe/diwanops` |
+| **Codex** | `codex plugin marketplace add Mohamed-Joe/diwanops`, then install DiwanOps from the plugin list |
+| **Gemini CLI** | `gemini extensions install https://github.com/Mohamed-Joe/diwanops` |
+| **Cursor** | Clone this repository and run `./install.sh cursor` |
+| **ChatGPT** | Upload a skill from the [ZIP files](https://github.com/Mohamed-Joe/diwanops/tree/downloads) |
+| **Any other AI** | Paste a `SKILL.md` file into the system prompt or the chat |
+
+Windows, updates and removal are in the [installation guide](docs/INSTALL.md).
+
+## What it does and does not do
 
 | It does | It does not |
 |---|---|
-| Splits a business request into steps and runs each role in order | Run in the background: nothing happens until you ask |
-| Writes every result to a file in workspace/ so you can read and edit it, and archives earlier versions | Install the linked projects: Agent Reach, n8n, OpenClaw and the rest are optional |
-| Follows the company rules before spending, sending or publishing | Connect to WhatsApp, payments or ad accounts by itself |
-| Works in any assistant that can read a SKILL.md file | Technically block actions: the rules are instructions to your assistant, so keep its permission prompts on |
+| Split a request into steps and run each role in order | Run in the background: nothing happens until you ask |
+| Write results to files you can read and edit | Collect data: it has no server, account or tracking |
+| Search the public web for research, using your assistant's own tools | Connect to WhatsApp, payments or ad accounts by itself |
+| Ask before spending, sending, publishing or deleting | Technically block actions: the rules are instructions, so keep your assistant's permission prompts on |
 
-<a name="the-team"></a>
+The plugin contains instructions only: no hooks, no background programs and no connectors. The scripts in this repository (`install.sh`, `install.ps1`, `get-projects.sh` and the build tool) run only if you start them.
 
-## <picture><img src="docs/assets/icons/section-users.svg" width="22" height="22" align="absmiddle" alt=""></picture> The team
+Files in `workspace/` stay on your machine. Whatever your assistant reads is handled under that assistant's own terms.
 
-| | Role | Job | Writes | Optional project |
-|---|---|---|---|---|
-| <img src="docs/assets/icons/company.svg" width="36" alt=""> | **General Manager**<br>[`company`](skills/company/SKILL.md) | Takes your request, splits it, and tracks every handoff | `workspace/00-plan.md` | - |
-| <img src="docs/assets/icons/company-researcher.svg" width="36" alt=""> | **Researcher**<br>[`company-researcher`](skills/company-researcher/SKILL.md) | Finds what the market actually wants, with sources | `workspace/01-research.md` | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) |
-| <img src="docs/assets/icons/company-marketing.svg" width="36" alt=""> | **Marketing**<br>[`company-marketing`](skills/company-marketing/SKILL.md) | Writes the offer, the page and ad text, and the price proposal | `workspace/02-marketing.md` | [marketingskills](https://github.com/coreyhaines31/marketingskills) |
-| <img src="docs/assets/icons/company-designer.svg" width="36" alt=""> | **Designer**<br>[`company-designer`](skills/company-designer/SKILL.md) | Designs the identity, pages, ads and slide decks | `workspace/03-design.md` | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| <img src="docs/assets/icons/company-art-director.svg" width="36" alt=""> | **Art Director**<br>[`company-art-director`](skills/company-art-director/SKILL.md) | Reviews finished work and sends weak work back, for up to two rounds | `workspace/04-review.md` | [impeccable](https://github.com/pbakaus/impeccable) |
-| <img src="docs/assets/icons/company-operations.svg" width="36" alt=""> | **Operations**<br>[`company-operations`](skills/company-operations/SKILL.md) | Designs the order flow and its automations | `workspace/05-operations.md` | [n8n](https://github.com/n8n-io/n8n) |
-| <img src="docs/assets/icons/company-accountant.svg" width="36" alt=""> | **Accountant**<br>[`company-accountant`](skills/company-accountant/SKILL.md) | Produces invoices, budgets, spreadsheets and contract drafts | `workspace/06-accounts.md` | [skills](https://github.com/anthropics/skills) |
-| <img src="docs/assets/icons/company-secretary.svg" width="36" alt=""> | **Secretary**<br>[`company-secretary`](skills/company-secretary/SKILL.md) | Drafts replies and logs incoming orders | `workspace/07-secretary.md` | [openclaw](https://github.com/openclaw/openclaw) |
-| <img src="docs/assets/icons/company-memory.svg" width="36" alt=""> | **Memory**<br>[`company-memory`](skills/company-memory/SKILL.md) | Keeps decisions so nobody on the team forgets | `workspace/memory.md` | [mempalace](https://github.com/MemPalace/mempalace) |
-| <img src="docs/assets/icons/company-hr.svg" width="36" alt=""> | **HR**<br>[`company-hr`](skills/company-hr/SKILL.md) | Spots a missing role and drafts a new one | `workspace/08-hiring.md` | [agency-agents](https://github.com/msitarzewski/agency-agents) |
-| <img src="docs/assets/icons/company-office.svg" width="36" alt=""> | **Office**<br>[`company-office`](skills/company-office/SKILL.md) | Builds a status board of who produced what | `workspace/office.html` | [three.js](https://github.com/mrdoob/three.js) |
+## Optional projects
 
-<a name="install"></a>
+Every role works on its own. Some can also use open-source projects such as n8n for live automations. They are linked, not included: see [Tools](docs/TOOLS.md) and [third-party notices](THIRD_PARTY.md).
 
-## <picture><img src="docs/assets/icons/section-download.svg" width="22" height="22" align="absmiddle" alt=""></picture> Install
+## More
 
-<details open>
-<summary><picture><img src="docs/assets/platforms/tile-claude-code.svg" alt="Claude Code" title="Claude Code" width="20" height="20"></picture> <b>Claude Code</b></summary>
+[Installation](docs/INSTALL.md) · [Tools](docs/TOOLS.md) · [Development](DEVELOPMENT.md) · [Report a problem](https://github.com/Mohamed-Joe/diwanops/issues)
 
-```
-/plugin marketplace add Mohamed-Joe/company-ai-agents
-/plugin install company-ai-agents@company-ai-agents
-```
+## License
 
-Run both commands inside Claude Code.
-</details>
+[Apache-2.0](LICENSE). Copyright 2026 Mr. Joe. Linked projects keep their own licenses. Product names and logos belong to their owners and do not imply endorsement.
 
-<details>
-<summary><picture><img src="docs/assets/platforms/tile-codex.svg" alt="Codex" title="Codex" width="20" height="20"></picture> <b>Codex</b></summary>
-
-```
-git clone https://github.com/Mohamed-Joe/company-ai-agents
-cd company-ai-agents
-./install.sh codex
-```
-
-Skills go to ~/.agents/skills. Type $company to call the manager.
-</details>
-
-<details>
-<summary><picture><img src="docs/assets/platforms/tile-windows.svg" alt="Windows" title="Windows" width="20" height="20"></picture> <b>Windows</b></summary>
-
-```
-git clone https://github.com/Mohamed-Joe/company-ai-agents
-cd company-ai-agents
-powershell -ExecutionPolicy Bypass -File .\install.ps1
-```
-
-Add -Target claude, codex, cursor or gemini to install for one tool only.
-</details>
-
-<details>
-<summary><picture><img src="docs/assets/platforms/tile-cursor.svg" alt="Cursor" title="Cursor" width="20" height="20"></picture> <b>Cursor</b></summary>
-
-```
-git clone https://github.com/Mohamed-Joe/company-ai-agents
-cd company-ai-agents
-./install.sh cursor
-```
-
-Skills go to ~/.cursor/skills.
-</details>
-
-<details>
-<summary><picture><img src="docs/assets/platforms/tile-gemini.svg" alt="Gemini" title="Gemini" width="20" height="20"></picture> <b>Gemini</b></summary>
-
-```
-git clone https://github.com/Mohamed-Joe/company-ai-agents
-cd company-ai-agents
-./install.sh gemini
-```
-
-Skills go to ~/.gemini/skills.
-</details>
-
-<details>
-<summary><picture><img src="docs/assets/platforms/tile-claude.svg" alt="Claude app" title="Claude app" width="20" height="20"></picture> <b>Claude app</b></summary>
-
-```
-dist/company.zip
-```
-
-Turn on code execution in Settings > Capabilities, then Customize > Skills > Create skill. Upload each ZIP from the dist folder.
-</details>
-
-<details>
-<summary><picture><img src="docs/assets/platforms/tile-chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="20" height="20"></picture> <b>ChatGPT</b></summary>
-
-```
-dist/company.zip
-```
-
-Skills > Create > Upload from your computer. Availability depends on your plan and workspace.
-</details>
-
-<details>
-<summary><b>Other AI</b></summary>
-
-```
-skills/company/SKILL.md
-```
-
-Paste the file into the system prompt or the chat.
-</details>
-
-<a name="linked-projects"></a>
-
-## <picture><img src="docs/assets/icons/section-link.svg" width="22" height="22" align="absmiddle" alt=""></picture> Linked projects
-
-The original projects are linked as submodules, not copied. Download all of them (large) with `./get-projects.sh`, or on Windows `git submodule update --init --depth 1`. GitHub's Download ZIP button leaves them out. See [THIRD_PARTY.md](THIRD_PARTY.md).
-
-<a name="documentation"></a>
-
-## <picture><img src="docs/assets/icons/section-book-open.svg" width="22" height="22" align="absmiddle" alt=""></picture> Documentation
-
-| Guide | Content |
-|---|---|
-| [Installation](docs/INSTALL.md) | Every system and app, update and removal |
-| [Tools](docs/TOOLS.md) | Optional projects and our scripts |
-| [Development](DEVELOPMENT.md) | Edit or add skills |
-| [Changelog](CHANGELOG.md) | Versions |
-
-<a name="faq"></a>
-
-## <picture><img src="docs/assets/icons/section-circle-question-mark.svg" width="22" height="22" align="absmiddle" alt=""></picture> FAQ
-
-**Does it cost anything?**<br>The skills add no fee. Your AI assistant uses its own plan or API credits.
-
-**Where does my data go?**<br>Work files stay in workspace/. Whatever your assistant reads is handled by that assistant under its own terms.
-
-**Do I need the linked projects?**<br>No. Add one only when a role needs it, for example n8n for live automations. Each keeps its own license.
-
-**How do I remove it?**<br>Delete the company* folders from your skills directory, or run /plugin uninstall in Claude Code.
-
-<a name="license"></a>
-
-## <picture><img src="docs/assets/icons/section-scale.svg" width="22" height="22" align="absmiddle" alt=""></picture> License
-
-[Apache-2.0](LICENSE), Copyright 2026 Mr. Joe. Linked projects keep their own licenses.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg">
-    <img src="docs/assets/signature-light.svg" alt="Signature of Mr. Joe, copyright 2026" width="260">
-  </picture>
-</p>
+![Signature of Mr. Joe](docs/assets/signature-light.svg#gh-light-mode-only)
+![Signature of Mr. Joe](docs/assets/signature-dark.svg#gh-dark-mode-only)
