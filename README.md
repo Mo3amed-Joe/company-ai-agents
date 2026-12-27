@@ -32,19 +32,19 @@ The General Manager runs only the roles a request needs. For a single task you c
 
 ## The team
 
-| | Role | Skill | Job | Writes in `workspace/` |
-|---|---|---|---|---|
-| ![General Manager](docs/assets/icons/company.svg) | **General Manager** | [`company`](skills/company/SKILL.md) | Takes the request, plans it and runs only the roles it needs | `00-plan.md` |
-| ![Researcher](docs/assets/icons/company-researcher.svg) | **Researcher** | [`company-researcher`](skills/company-researcher/SKILL.md) | Finds what the market wants, with a link for every claim | `01-research.md` |
-| ![Marketing](docs/assets/icons/company-marketing.svg) | **Marketing** | [`company-marketing`](skills/company-marketing/SKILL.md) | Writes the offer, the page and ad text, and the price proposal | `02-marketing.md` |
-| ![Designer](docs/assets/icons/company-designer.svg) | **Designer** | [`company-designer`](skills/company-designer/SKILL.md) | Designs the identity, pages, ads and slide decks | `03-design.md` |
-| ![Art Director](docs/assets/icons/company-art-director.svg) | **Art Director** | [`company-art-director`](skills/company-art-director/SKILL.md) | Reviews finished work and sends weak work back, for up to two rounds | `04-review.md` |
-| ![Operations](docs/assets/icons/company-operations.svg) | **Operations** | [`company-operations`](skills/company-operations/SKILL.md) | Designs the order flow and its automations | `05-operations.md` |
-| ![Accountant](docs/assets/icons/company-accountant.svg) | **Accountant** | [`company-accountant`](skills/company-accountant/SKILL.md) | Prepares invoices, budgets, spreadsheets and contract drafts | `06-accounts.md` |
-| ![Secretary](docs/assets/icons/company-secretary.svg) | **Secretary** | [`company-secretary`](skills/company-secretary/SKILL.md) | Drafts replies and logs incoming orders | `07-secretary.md` |
-| ![Memory](docs/assets/icons/company-memory.svg) | **Memory** | [`company-memory`](skills/company-memory/SKILL.md) | Keeps decisions so nobody forgets them | `memory.md` |
-| ![HR](docs/assets/icons/company-hr.svg) | **HR** | [`company-hr`](skills/company-hr/SKILL.md) | Drafts a new role when one is missing | `08-hiring.md` |
-| ![Office](docs/assets/icons/company-office.svg) | **Office** | [`company-office`](skills/company-office/SKILL.md) | Builds a status board of who produced what | `office.html` |
+| Role | Job | Writes in `workspace/` |
+|---|---|---|
+| ![General Manager](docs/assets/icons/company.svg) **General Manager**<br>[`company`](skills/company/SKILL.md) | Takes the request, plans it and runs only the roles it needs | `00-plan.md` |
+| ![Researcher](docs/assets/icons/company-researcher.svg) **Researcher**<br>[`company-researcher`](skills/company-researcher/SKILL.md) | Finds what the market wants, with a link for every claim | `01-research.md` |
+| ![Marketing](docs/assets/icons/company-marketing.svg) **Marketing**<br>[`company-marketing`](skills/company-marketing/SKILL.md) | Writes the offer, the page and ad text, and the price proposal | `02-marketing.md` |
+| ![Designer](docs/assets/icons/company-designer.svg) **Designer**<br>[`company-designer`](skills/company-designer/SKILL.md) | Designs the identity, pages, ads and slide decks | `03-design.md` |
+| ![Art Director](docs/assets/icons/company-art-director.svg) **Art Director**<br>[`company-art-director`](skills/company-art-director/SKILL.md) | Reviews finished work and sends weak work back, for up to two rounds | `04-review.md` |
+| ![Operations](docs/assets/icons/company-operations.svg) **Operations**<br>[`company-operations`](skills/company-operations/SKILL.md) | Designs the order flow and its automations | `05-operations.md` |
+| ![Accountant](docs/assets/icons/company-accountant.svg) **Accountant**<br>[`company-accountant`](skills/company-accountant/SKILL.md) | Prepares invoices, budgets, spreadsheets and contract drafts | `06-accounts.md` |
+| ![Secretary](docs/assets/icons/company-secretary.svg) **Secretary**<br>[`company-secretary`](skills/company-secretary/SKILL.md) | Drafts replies and logs incoming orders | `07-secretary.md` |
+| ![Memory](docs/assets/icons/company-memory.svg) **Memory**<br>[`company-memory`](skills/company-memory/SKILL.md) | Keeps decisions so nobody forgets them | `memory.md` |
+| ![HR](docs/assets/icons/company-hr.svg) **HR**<br>[`company-hr`](skills/company-hr/SKILL.md) | Drafts a new role when one is missing | `08-hiring.md` |
+| ![Office](docs/assets/icons/company-office.svg) **Office**<br>[`company-office`](skills/company-office/SKILL.md) | Builds a status board of who produced what | `office.html` |
 
 Orders are kept in `orders.md` and invoice numbers in `invoices.md`. Earlier results move to `archive/` instead of being overwritten.
 
