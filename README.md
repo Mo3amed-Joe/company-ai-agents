@@ -87,5 +87,9 @@ Every role works on its own. Some can also use open-source projects such as n8n 
 
 [Apache-2.0](LICENSE). Copyright 2026 Mr. Joe. Linked projects keep their own licenses. Product names and logos belong to their owners and do not imply endorsement.
 
-![Signature of Mr. Joe](docs/assets/signature-light.svg#gh-light-mode-only)
-![Signature of Mr. Joe](docs/assets/signature-dark.svg#gh-dark-mode-only)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg">
+    <img src="docs/assets/signature-light.svg" alt="Signature of Mr. Joe, copyright 2026" width="260">
+  </picture>
+</p>
