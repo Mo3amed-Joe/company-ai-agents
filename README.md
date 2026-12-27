@@ -89,7 +89,7 @@ Every role works on its own. Some can also use open-source projects such as n8n 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg">
-    <img src="docs/assets/signature-light.svg" alt="Signature of Mr. Joe, copyright 2027" width="260">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg?v=2027">
+    <img src="docs/assets/signature-light.svg?v=2027" alt="Signature of Mr. Joe, copyright 2027" width="260">
   </picture>
 </p>
