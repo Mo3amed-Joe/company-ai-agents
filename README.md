@@ -58,15 +58,13 @@ Orders are kept in `orders.md` and invoice numbers in `invoices.md`. Earlier res
 
 ## <img src="docs/assets/icons/section-download.svg" width="22" height="22" align="absmiddle" alt=""> Install
 
-| Assistant | How |
-|---|---|
-| **Claude Code** | `/plugin marketplace add Mohamed-Joe/DiwanOps`, then `/plugin install diwanops@diwanops` |
-| **Claude app** | Plugins, then Add, then Add marketplace, and enter `Mohamed-Joe/DiwanOps` |
-| **Codex** | `codex plugin marketplace add Mohamed-Joe/DiwanOps`, then install DiwanOps from the plugin list |
-| **Gemini CLI** | `gemini extensions install https://github.com/Mohamed-Joe/DiwanOps` |
-| **Cursor** | Clone this repository and run `./install.sh cursor` |
-| **ChatGPT** | Upload a skill from the [ZIP files](https://github.com/Mohamed-Joe/DiwanOps/tree/downloads) |
-| **Any other AI** | Paste a `SKILL.md` file into the system prompt or the chat |
+- **Claude Code**: `/plugin marketplace add Mohamed-Joe/DiwanOps`, then `/plugin install diwanops@diwanops`
+- **Claude app**: Plugins, then Add, then Add marketplace, and enter `Mohamed-Joe/DiwanOps`
+- **Codex**: `codex plugin marketplace add Mohamed-Joe/DiwanOps`, then install DiwanOps from the plugin list
+- **Gemini CLI**: `gemini extensions install https://github.com/Mohamed-Joe/DiwanOps`
+- **Cursor**: Clone this repository and run `./install.sh cursor`
+- **ChatGPT**: Upload a skill from the [ZIP files](https://github.com/Mohamed-Joe/DiwanOps/tree/downloads)
+- **Any other AI**: Paste a `SKILL.md` file into the system prompt or the chat
 
 Windows, updates and removal are in the [installation guide](docs/INSTALL.md).
 
