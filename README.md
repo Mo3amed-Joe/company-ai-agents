@@ -99,11 +99,11 @@ Every role works on its own. Some can also use open-source projects such as n8n 
 
 ## <img src="docs/assets/icons/section-scale.svg" width="22" height="22" align="absmiddle" alt=""> License
 
-[Apache-2.0](LICENSE). Copyright 2026 Mr. Joe. Linked projects keep their own licenses. Product names and logos belong to their owners and do not imply endorsement.
+[Apache-2.0](LICENSE). Copyright 2027 Mr. Joe. Linked projects keep their own licenses. Product names and logos belong to their owners and do not imply endorsement.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg?v=2026">
-    <img src="docs/assets/signature-light.svg?v=2026" alt="Signature of Mr. Joe, copyright 2026" width="260">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg?v=2027">
+    <img src="docs/assets/signature-light.svg?v=2027" alt="Signature of Mr. Joe, copyright 2027" width="260">
   </picture>
 </p>
